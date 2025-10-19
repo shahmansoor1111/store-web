@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store</title>
+</head>
+<style>
+    .container{
+        height: 300px;
+       justify-content: space-between;
+        display: flex;
+
+    }
+    .one{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .child1{
+        height: 200px;
+        width: 300px;
+        background-color: brown;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/shoes1.photo.webp);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .child2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+
+    }
+    .two{
+        height: 200px;
+        width: 290px;
+        
+    }
+    .son1{
+        height: 200px;
+        width: 300px;
+        background-color: thistle;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/shoes5.photo.webp);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .son2{
+        height: 50px;
+        width: 300px;
+        text-align: center;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .three{
+        height: 200px;
+        width: 290px;
+       
+    }
+    .beta1{
+        height: 200px;
+        width: 300px;
+        background-color: brown;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/shoes6.photo.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .beta2{
+        height: 50px;
+        width: 300px;
+        text-align: center;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .four{
+        height: 200px;
+        width: 290px;
+        
+    }
+    .khan1{
+        height: 200px;
+        width: 300px;
+        background-color: rgb(65, 42, 165);
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/shoes9.photo.webp);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .khan2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        text-align: center;
+    }
+    h1{
+        text-align: center;
+        background-color: black;
+        color: red;
+    }
+    .papa{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .abu{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .mama{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .kaka{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .na1{
+        height: 200px;
+        width: 300px;
+        background-color: brown;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/cot1.photo.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .na2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .ma1{
+        height: 200px;
+        width: 300px;
+        background-color: brown;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/cot2.photo.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .ma2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .ba1{
+        height: 200px;
+        width: 300px;
+        background-color: brown;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/cot3.photo.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .ba2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .va1{
+        height: 200px;
+        width: 300px;
+        background-color: brown;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/cot4.photo.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .va2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .oaoa{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .iaia{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .uaua{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .yaya{
+        height: 200px;
+        width: 290px;
+        background-color: red;
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+    }
+    .lala1{
+  height: 200px;
+        width: 300px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/pant1.photo.avif);
+        background-repeat: no-repeat;
+        background-position: 30px;
+    }
+    .lala2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+
+    }
+    .gaga1{
+        height: 200px;
+        width: 300px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/pant2.photo.avif);
+        background-repeat: no-repeat;
+        background-position: 30px;
+    }
+    .gaga2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+
+    }
+    .jaja1{
+        height: 200px;
+        width: 300px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/pant3.photo.avif);
+        background-repeat: no-repeat;
+        background-position: 30px;
+    }
+    .jaja2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+
+    }
+    .haha1{
+        height: 200px;
+        width: 300px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+        background-image: url(./images/pant4.photo.avif);
+        background-repeat: no-repeat;
+        background-position: 30px;
+    }
+    .haha2{
+        height: 50px;
+        width: 300px;
+       text-align: center;
+       
+        border-radius: 40px;
+        box-shadow: 9px 9px 9px;
+
+    }
+
+</style>
+<body>
+    <div class="head">
+        <h1>My Store</h1>
+    </div>
+    <div class="container">
+        <div class="one">
+            <div class="child1">
+
+            </div>
+            <div class="child2">
+                <s style="position: relative;top: 20px;">$2000</s><b style="position: relative;top: 20px;"> Rs.1500</b> 
+
+            </div>
+
+        </div>
+        <div class="two">
+            <div class="son1">
+
+            </div>
+            <div class="son2">
+                <s style="position: relative;top: 20px;">$3000</s><b style="position: relative;top: 20px;"> Rs.2800</b> 
+            </div>
+
+        </div>
+        <div class="three">
+            <div class="beta1">
+
+            </div>
+            <div class="beta2">
+                <s style="position: relative;top: 20px;">$1400</s><b style="position: relative;top: 20px;"> Rs.1300</b> 
+            </div>
+            
+            </div>
+            <div class="four">
+                <div class="khan1">
+                    
+                </div>
+                <div class="khan2">
+                    <s style="position: relative;top: 20px;">$5000</s><b style="position: relative;top: 20px;"> Rs.3500</b> 
+                </div>
+        </div>
+        
+    </div>
+    <div class="head">
+        <h1>Jackets</h1>
+    </div>
+    <div class="container">
+        <div class="papa">
+            <div class="na1">
+
+            </div>
+            <div class="na2">
+                <s style="position: relative;top: 20px;">$2000</s><b style="position: relative;top: 20px;"> Rs.1200</b> 
+
+            </div>
+
+        </div>
+        <div class="abu">
+            <div class="ma1">
+
+            </div>
+            <div class="ma2">
+                <s style="position: relative;top: 20px;">$3000</s><b style="position: relative;top: 20px;"> Rs.2900</b> 
+            </div>
+
+        </div>
+        <div class="mama">
+            <div class="ba1">
+
+            </div>
+            <div class="ba2">
+                <s style="position: relative;top: 20px;">$1400</s><b style="position: relative;top: 20px;"> Rs.1100</b> 
+            </div>
+            
+            </div>
+            <div class="kaka">
+                <div class="va1">
+                    
+                </div>
+                <div class="va2">
+                    <s style="position: relative;top: 20px;">$5000</s><b style="position: relative;top: 20px;"> Rs.3500</b> 
+                </div>
+        </div>
+        
+    </div>
+    <div class="head">
+        <h1>Paints</h1>
+    </div>
+    <div class="container">
+        <div class="oaoa">
+            <div class="lala1">
+
+            </div>
+            <div class="lala2">
+                <s style="position: relative;top: 20px;">$2000</s><b style="position: relative;top: 20px;"> Rs.1200</b> 
+
+            </div>
+
+        </div>
+        <div class="iaia">
+            <div class="jaja1">
+
+            </div>
+            <div class="jaja2">
+                <s style="position: relative;top: 20px;">$3000</s><b style="position: relative;top: 20px;"> Rs.2500</b> 
+            </div>
+
+        </div>
+        <div class="uaua">
+            <div class="haha1">
+
+            </div>
+            <div class="haha2">
+                <s style="position: relative;top: 20px;">$1400</s><b style="position: relative;top: 20px;"> Rs.1000</b> 
+            </div>
+            
+            </div>
+            <div class="yaya">
+                <div class="gaga1">
+                    
+                </div>
+                <div class="gaga2">
+                    <s style="position: relative;top: 20px;">$5000</s><b style="position: relative;top: 20px;"> Rs.3500</b> 
+                </div>
+        </div>
+        
+    </div>
+</body>
+</html>
